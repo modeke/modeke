@@ -34,14 +34,14 @@ Across multiple Health Facilities in different districts in the West Nile Region
 
 Three connected projects drawn directly from fieldwork - check the Data, combine it, then map it:
 
-1. **Health Data Quality Checker** *(Planned - Software Engineering Flagship)*  
-   A **React** and **Python (FastAPI)** web application with sign-in, role-based access, an audit log, automated tests, and **Docker** setup - validating source-register and **eRegister** summaries against **DHIS2** and Tracker exports on synthetic Data before reporting deadlines.
+1.**Health Data Quality Checker** *(Planned - Software Engineering Flagship)*  
+A **React** and **Python (FastAPI)** web application with sign-in, role-based access, an audit log, automated tests, and **Docker** setup - validating source-register and **eRegister** summaries against **DHIS2** and Tracker exports on synthetic Data before reporting deadlines.
 
-2. **Multi-Source Health Reporting ETL Pipeline** *(Planned - Data Engineering)*  
-   An automated **Python** and **SQL** pipeline combining public **DHIS2** demo data, **ODK** survey exports, and **Tracker** CSVs into **PostgreSQL** - standardizing indicators, running data-quality tests on a schedule, and documenting the warehouse schema.
+2.**Multi-Source Health Reporting ETL Pipeline** *(Planned - Data Engineering)*  
+An automated **Python** and **SQL** pipeline combining public **DHIS2** demo data, **ODK** survey exports, and **Tracker** CSVs into **PostgreSQL** - standardizing indicators, running data-quality tests on a schedule, and documenting the warehouse schema.
 
-3. **West Nile Geospatial & Reporting Dashboard** *(Planned - Data Science & GIS)*  
-   Fed from the pipeline output: an interactive Python geospatial and reporting-completeness app (paired with **Power BI** screenshots) exploring simple predictive flags for late or incomplete **DHIS2 / eRegister** submissions.
+3.**West Nile Geospatial & Reporting Dashboard** *(Planned - Data Science & GIS)*  
+Fed from the pipeline output: an interactive Python geospatial and reporting-completeness app (paired with **Power BI** screenshots) exploring simple predictive flags for late or incomplete **DHIS2 / eRegister** submissions.
 
 ---
 
